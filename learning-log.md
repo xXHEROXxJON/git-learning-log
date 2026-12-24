@@ -7,5 +7,6 @@ I'm learning Git and version control to track my work.
 - Learn branching and merging
 - Push my work to Github
 
-## What did I learn today
-- Git tracks changes to a file over time
+## What I Learned Today
+- Git is like a time machine for your files
+- Every commit is a snapshot you can go back to
